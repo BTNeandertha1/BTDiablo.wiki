@@ -1,27 +1,17 @@
 This page will list Patch Notes by patch. For a full, single list of changes check the [Changes](https://github.com/BTNeandertha1/BTDiablo#changes) section on the front page.
 
 # Patch #1
-# Changes
-**WARNING** This patch will brick everything BEWARE!!! (People Said Runes and Gems Survive)
-
-- Details: This Increased Caps on items for the longevity of the mod (helps prevent future bricking)
-
-- How to get current Patch X 
-   - Delete your old BTD Files
-   - Paste in Shared Stash Files
-   - Create a New Character
-   
+# Patch Notes
 ## Game 
 - Item Levels Shown
 - 3 Additional Shared Stash Tabs
-- Negative 30 all res (Only effects the Player)
+- Negative 30 all res
 - Negative 199 MF
 - Start with nothing
 
 ## Characters
 - Greatly improved stamina for all classes (~20% better than old Assassin Stamina)
 - Greatly improved Attack Rating for all classes (All classes start with 750 AR was -15 to 20)
-- Can now use character creation like normal for both Hardcore and Softcore
 
 ## Shrines
 - Made Gem Shrines Much more common
@@ -71,16 +61,11 @@ This page will list Patch Notes by patch. For a full, single list of changes che
    - Removed -33% Gold Find
 - Black 
    - 7 MDR (was 2)
-- Wealth
-   - Added 20 Faster Run/Walk
-   - Added 10% Increased Attack Speed
-   - 1 Magic Find% per Level (was 100)
+- Stealth
+   - Added 33% Piercing Attack
 
 ## Gems
 - Topaz Magic Find replaced with Faster Run/Walk
-
-## Items
-- Necro shields adds 33% Pierce for the Teeth mechanic (was Poison Damage)
 
 ## Shop
 - Added Imbue for Gold at Charsi 575k
@@ -108,9 +93,9 @@ This page will list Patch Notes by patch. For a full, single list of changes che
 - Elixir + Spleen + Jawbone + Quill = MF Potion
 
 ## Endgame
-- OP Repeatable recipes:
-   - Zod + SOJ + Sur + SOH + Charsi's Malus + ANY Body Armor = +1 to Teleport, + 25MF + 25GF + 1 Light Radius
-   - Cham + SOH + Ist + Lem + Charsi's Malus + ANY gear piece = +25% MF + 25%GF + 1 Light Radius
+- OP Repeatable recipes on ANY gear piece:
+   - Zod + SOJ + Sur + SOH + Charsi's Malus + Any gear piece = +1 to Teleport, + 25MF + 25GF + 1 Light Radius
+   - Cham + SOH + Ist + Lem + Charsi's Malus + Any gear piece = +25% MF + 25%GF + 1 Light Radius
 
 ## Monsters
 - Mephisto can fly now
@@ -164,7 +149,6 @@ This page will list Patch Notes by patch. For a full, single list of changes che
 - 85 Great Marsh
 - 85 Flayer Dungeon (All Levels)
 - 85 Spider Cavern
-- Lower Kurast is DANGEROUS in NIGHTMARE and HELL... Like really...
 
 ### Act 4
 - 84 Outer Steps 
