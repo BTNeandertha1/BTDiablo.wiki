@@ -1,7 +1,7 @@
 This page will list Patch Notes by patch. For a full, single, list of changes check the [Changes](https://github.com/BTNeandertha1/BTDiablo#changes) section on the front page.
 
 # Patch #2
-WARNING This patch will brick everything BEWARE!!! (People Said Runes and Gems Survive)  
+**WARNING** This patch will brick everything BEWARE!!! (People Said Runes and Gems Survive)  
 Details: This Increased Caps on items for the longevity of the mod (helps prevent future bricking)  
 How to get current Patch X  
 1. Delete your old BTD Files
