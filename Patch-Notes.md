@@ -1,4 +1,4 @@
-This page will list Patch Notes by patch. For a full, single list of changes check the [Changes](https://github.com/BTNeandertha1/BTDiablo#changes) section on the front page.
+This page will list Patch Notes by patch. For a full, single, list of changes check the [Changes](https://github.com/BTNeandertha1/BTDiablo#changes) section on the front page.
 
 # Patch #2
 WARNING This patch will brick everything BEWARE!!! (People Said Runes and Gems Survive)  
