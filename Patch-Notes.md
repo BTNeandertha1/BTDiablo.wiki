@@ -1,23 +1,22 @@
 This page will list Patch Notes by patch. For a full, single list of changes check the [Changes](https://github.com/BTNeandertha1/BTDiablo#changes) section on the front page.
 
 # Patch #1
-# Patch Notes
-## Game 
+**Game**  
 - Item Levels Shown
 - 3 Additional Shared Stash Tabs
 - Negative 30 all res
 - Negative 199 MF
 - Start with nothing
 
-## Characters
+**Characters**  
 - Greatly improved stamina for all classes (~20% better than old Assassin Stamina)
 - Greatly improved Attack Rating for all classes (All classes start with 750 AR was -15 to 20)
 
-## Shrines
+**Shrines**  
 - Made Gem Shrines Much more common
    - Removed: Armor, Stamina, Portal, Fire, Exploding, Poison
 
-## Runewords
+**Runewords**  
 - Enigma is now Jah Ith Sol (was Jah Ith Ber)
    - Added Flat Physical Damage Reduction
    - Removed Strength and % Damage Reduction
@@ -64,10 +63,10 @@ This page will list Patch Notes by patch. For a full, single list of changes che
 - Stealth
    - Added 33% Piercing Attack
 
-## Gems
+**Gems**  
 - Topaz Magic Find replaced with Faster Run/Walk
 
-## Shop
+**Shop**  
 - Added Imbue for Gold at Charsi 575k
 - Added Socket for Gold at Larzuk 2.2 Mil
 - Added Essences for Gold at Akara (150k B, 325k Y, 750k R, 1.5 Mil R)
@@ -76,7 +75,7 @@ This page will list Patch Notes by patch. For a full, single list of changes che
 - Added BigDinn at Ormus (90k)
 - Cube with Magic Staff for (?/33) Teleport Charges
 
-## Recipes
+**Recipes**  
 - (WIP) Corruptions With Standard of Heros (Not Runewords)
 - Rune Downgrading 1 to 1 (Key + Rune = Downgrade)
 - Any base Crafting including Eth Items
@@ -92,15 +91,15 @@ This page will list Patch Notes by patch. For a full, single list of changes che
 - Elixir + Health Potion + Mana Potion = Rejuvination Potion
 - Elixir + Spleen + Jawbone + Quill = MF Potion
 
-## Endgame
+**Endgame**  
 - OP Repeatable recipes on ANY gear piece:
    - Zod + SOJ + Sur + SOH + Charsi's Malus + Any gear piece = +1 to Teleport, + 25MF + 25GF + 1 Light Radius
    - Cham + SOH + Ist + Lem + Charsi's Malus + Any gear piece = +25% MF + 25%GF + 1 Light Radius
 
-## Monsters
+**Monsters**  
 - Mephisto can fly now
 
-## Elites
+**Elites**  
 - 2x Aura Range
 - Removed: Holy Fire, Holy Shock, Blessed Aim
 - Added Vigor, Concentration, Higher chance for Fanatacism
@@ -114,20 +113,20 @@ This page will list Patch Notes by patch. For a full, single list of changes che
    - Ismail Vilehand is now Always Aura Enchanted (Travincal)
    - Bremm Sparkfist is now always Cursed (Durance of Hate Level 3)
 
-## Difficulties
-### Nightmare  
+**Difficulties**  
+**Nightmare**  
 - -45% Resistance (was -40)
 - 5% more density
 - 10% more Elites
 
-### Hell
+**Hell**  
 - -110% Resistance (was -100)
 - 25% more Density and Elites
 
-## Area Changes
+**Area Changes**  
 (Level changes are for Hell Only)
 
-### Act 1
+**Act 1**  
 - 85 Cave Level (Both Levels)
 - 85 Hole Level (Both Levels)
 - 85 Tristram
@@ -138,25 +137,25 @@ This page will list Patch Notes by patch. For a full, single list of changes che
 - 85 Tower 5
 - 83 Cow Level and increased density an additional 10% (was 81)
 
-### Act 2 
+**Act 2**  
 - 85 Sewers (All Levels)
 - 85 Halls of the Dead (All Levels)
 - 85 Maggot Lair (All Levels)
 - 85 Claw Viper Temple (Both Levels)
 - 85 Tombs
 
-### Act 3
+**Act 3**  
 - 85 Great Marsh
 - 85 Flayer Dungeon (All Levels)
 - 85 Spider Cavern
 
-### Act 4
+**Act 4**  
 - 84 Outer Steps 
 - 85 Plains of Despair
 - 85 City of the Damned
 - Chaos Seal Bosses Same TC as Baal Waves
 
-### Act 5
+**Act 5**  
 - 85 All Zones
 - 87 Uber Areas (Forgotten Sands, Furnace of Pain and Matron’s Den) Also greatly increased Elite packs and density
 - 87 Uber Tristram 
@@ -166,6 +165,6 @@ This page will list Patch Notes by patch. For a full, single list of changes che
    - W2 = Death Lords
    - W3 = Souls
 
-## Skills
+**Skills**  
 - Static is Always 60%
 - Teeth can Pierce and removed Next Hit Delay
