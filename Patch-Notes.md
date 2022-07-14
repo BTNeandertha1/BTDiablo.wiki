@@ -1,5 +1,37 @@
 This page will list Patch Notes by patch. For a full, single list of changes check the [Changes](https://github.com/BTNeandertha1/BTDiablo#changes) section on the front page.
 
+# Patch #2
+WARNING This patch will brick everything BEWARE!!! (People Said Runes and Gems Survive)  
+Details: This Increased Caps on items for the longevity of the mod (helps prevent future bricking)  
+How to get current Patch X  
+1. Delete your old BTD Files
+2. Paste in Shared Stash Files
+3. Create a New Character
+
+**Game**  
+- Negative 30 all res (Only effects the Player)
+
+**Characters**  
+- Can now use character creation like normal for both Hardcore and Softcore
+
+**Runewords**  
+-Wealth
+   - Added 20 Faster Run/Walk
+   - Added 10% Increased Attack Speed
+   - 1 Magic Find% per Level (was 100)
+
+**Items**  
+- Necro shields adds 33% Pierce for the Teeth mechanic (was Poison Damage)
+
+**Engame**  
+- Zod + SoJ + Sur + SoH + Charsi's Malus recipe changes to any **body** armor
+
+**Area Changes**  
+**Act 3**  
+- Lower Kurast is DANGEROUS in NIGHTMARE and HELL... Like really...
+
+***
+
 # Patch #1
 **Game**  
 - Item Levels Shown
