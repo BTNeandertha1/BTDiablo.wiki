@@ -1,0 +1,1 @@
+This page will list Patch Notes by patch. For a full, single list of changes check the [Changes](https://github.com/BTNeandertha1/BTDiablo#changes) section on the front page.
