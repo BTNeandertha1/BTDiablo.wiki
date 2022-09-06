@@ -1,1 +1,1 @@
-[[https://github.com/BTNeandertha1/BTDiablo/blob/main/images/steeldriver.gif|Cranium Basher]]
+[[https://github.com/BTNeandertha1/BTDiablo/blob/main/images/GreatMaul.png|Cranium Basher]]
