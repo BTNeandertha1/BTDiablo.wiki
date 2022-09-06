@@ -1,2 +1,1 @@
-![Cranium Basher](/images/steeldriver.gif)
-
+[[https://github.com/BTNeandertha1/BTDiablo/blob/main/images/steeldriver.gif|Cranium Basher]]
