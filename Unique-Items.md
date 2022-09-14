@@ -180,6 +180,67 @@ Find all changes BTDiablo has made to Unique items here!
 </table>
 
 ## Boots
+### Exceptional
+#### Waterwalk
+<table>
+  <thead>
+    <tr>
+      <th rowspan="5">Image</th>
+      <th>Defense: 112-124 (varies)(Base Defense: 33-39)</th>
+    </tr>
+    <tr>
+      <th>Required Level: 32</th>
+    </tr>
+    <tr>
+      <th>Required Strength: 47</th>
+    </tr>
+    <tr>
+      <th>Durability: 14</th>
+    </tr>
+    <tr>
+      <th>Assassin Kick Damage: 28-50</th>
+    </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>+180-210% Enhanced Defense (varies)</td>
+      <td>+180-210% Enhanced Defense (varies)</td>
+    </tr>
+    <tr>
+      <td>20% Faster Run/Walk</td>
+      <td>$\textcolor{#9C87F7}{\text{40\%}}$ Faster Run/Walk</td>
+    </tr>
+    <tr>
+      <td>+100 Defense Vs. Missile</td>
+      <td>+100 Defense Vs. Missile</td>
+    </tr>
+    <tr>
+      <td>+15 To Dexterity</td>
+      <td>+15 To Dexterity</td>
+    </tr>
+    <tr>
+      <td>+5% Maximum Fire Resist</td>
+      <td>+5% Maximum Fire Resist</td>
+    </tr>
+    <tr>
+      <td>Heal Stamina Plus 50%</td>
+      <td>Heal Stamina Plus 50%</td>
+    </tr>
+    <tr>
+      <td>+40 Max Stamina</td>
+      <td>+40 Max Stamina</td>
+    </tr>
+    <tr>
+      <td>+45-65 To Life (varies)</td>
+      <td>+45-65 To Life (varies)</td>
+    </tr>
+  </tbody>
+</table>
+
 ### Elite
 #### Shadow Dancer's
 <table>
@@ -200,12 +261,12 @@ Find all changes BTDiablo has made to Unique items here!
     <tr>
       <th>Assassin Kick Damage: 83-149</th>
     </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
   </thead>
   <tbody>
-    <tr>
-      <td>Before</td>
-      <td>After</td>
-    </tr>
     <tr>
       <td>+70-100% Enhanced Defense (varies)</td>
       <td>+70-100% Enhanced Defense (varies)</td>
@@ -241,9 +302,61 @@ Find all changes BTDiablo has made to Unique items here!
   </tbody>
 </table>
 
-# Axes
-## Elite
-### Executioner's Justice
+## Gloves
+### Elite
+#### Steelrend
+<table>
+  <thead>
+    <tr>
+      <th rowspan="4">Image</th>
+      <th>Defense: 232-281 (varies)(Base Defense: 62-71)</th>
+    </tr>
+    <tr>
+      <th>Required Level: 70</th>
+    </tr>
+    <tr>
+      <th>Required Strength: $\textcolor{#9C87F7}{\text{130}}$ (Previously 185)</th>
+    </tr>
+    <tr>
+      <th>Durability: 24</th>
+    </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>+170-210 Defense (varies)</td>
+      <td>+170-210 Defense (varies)</td>
+    </tr>
+    <tr>
+      <td>+30-60% Enhanced Damage (varies)</td>
+      <td>$\textcolor{#9C87F7}{\text{+70-100\%}}$ Enhanced Damage (varies)</td>
+    </tr>
+    <tr>
+      <td>10% Chance of Crushing Blow</td>
+      <td>$\textcolor{#9C87F7}{\text{15\%}}$ Chance of Crushing Blow</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{(15-20)\% Deadly Strike (varies)}}$</td>
+    </tr>
+    <tr>
+      <td>+15-20 To Strength (varies)</td>
+      <td>+15-20 To Strength (varies)</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{Requirements -30\%}}$</td>
+    </tr>
+  </tbody>
+</table>
+
+# Weapons
+## Axes
+### Elite
+#### Executioner's Justice
 <table>
   <thead>
     <tr>
@@ -298,12 +411,224 @@ Find all changes BTDiablo has made to Unique items here!
   </tbody>
 </table>
 
-### Maces
+## Daggers
+### Elite
+#### Ghostflame
+<table>
+  <thead>
+    <tr>
+      <th rowspan="5">Image</th>
+      <th>One-Hand Damage: $\textcolor{#9C87F7}{\text{31 To 47 (39 Avg)}}$<br/>(Previously (133-156) To (203-238) (168-197 Avg))</th>
+    </tr>
+    <tr>
+      <th>Required Level: 66</th>
+    </tr>
+    <tr>
+      <th>Required Strength: 55</th>
+    </tr>
+    <tr>
+      <th>Required Dexterity: 57</th>
+    </tr>
+    <tr>
+      <th>Base Weapon Speed: [-10]</th>
+    </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{+4 to Fire Skills}}$</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{30\% Faster Cast Rate}}$</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{+5-10\% To Fire Skill Damage (varies)}}$</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{-(5-10)\% To Enemy Fire Resistance (varies)}}$</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{5\% To Maximum Fire Resist}}$</td>
+    </tr>
+    <tr>
+      <td>+190-240% Enhanced Damage (varies)</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>Ignore Target's Defense</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>+108 Magic Damage</td>
+      <td>+108 Magic Damage</td>
+    </tr>
+    <tr>
+      <td>10-15% Mana Stolen Per Hit (varies)</td>
+      <td></td>
+    </tr>
+    <tr>
+      <td>+2 To Light Radius</td>
+      <td>+2 To Light Radius</td>
+    </tr>
+    <tr>
+      <td>Indestructible</td>
+      <td>Indestructible</td>
+    </tr>
+    <tr>
+      <td>Ethereal (Cannot Be Repaired)</td>
+      <td>Ethereal (Cannot Be Repaired)</td>
+    </tr>
+  </tbody>
+</table>
+
+## Maces
+### Elite
+#### Schaefer's Hammer
+<table>
+  <thead>
+    <tr>
+      <th rowspan="4">Image</th>
+      <th>One-Hand Damage: $\textcolor{#9C87F7}{\text{(150-165) To (185-399) (157-292 Avg)}}$<br/>(Previously (100-114) To (124-338) (112-226 Avg))</th>
+    </tr>
+    <tr>
+      <th>Required Level: 79</th>
+    </tr>
+    <tr>
+      <th>Required Strength: 189</th>
+    </tr>
+    <tr>
+      <th>Base Weapon Speed: [20]</th>
+    </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>+100-130% Enhanced Damage (varies)</td>
+      <td>$\textcolor{#9C87F7}{\text{+200-230\%}}$ Enhanced Damage (varies)</td>
+    </tr>
+    <tr>
+      <td>+ (2 Per Character Level) 2-198 To Maximum Damage (Based On Character Level)</td>
+      <td>+ (2 Per Character Level) 2-198 To Maximum Damage (Based On Character Level)</td>
+    </tr>
+    <tr>
+      <td>Adds 50-200 Lightning Damage</td>
+      <td>Adds 50-200 Lightning Damage</td>
+    </tr>
+    <tr>
+      <td>+50% Damage To Undead</td>
+      <td>+50% Damage To Undead</td>
+    </tr>
+    <tr>
+      <td>20% Chance To Cast Level 10 Static Field On Striking</td>
+      <td>20% Chance To Cast Level $\textcolor{#9C87F7}{\text{20}}$ Static Field On Striking</td>
+    </tr>
+    <tr>
+      <td>20% Increased Attack Speed</td>
+      <td>$\textcolor{#9C87F7}{\text{60\%}}$ Increased Attack Speed</td>
+    </tr>
+    <tr>
+      <td>+ (8 Per Character Level) 8-792 To Attack Rating (Based On Character Level)</td>
+      <td>+ (8 Per Character Level) 8-792 To Attack Rating (Based On Character Level)</td>
+    </tr>
+    <tr>
+      <td>Lightning Resist +75%</td>
+      <td>Lightning Resist +75%</td>
+    </tr>
+    <tr>
+      <td>+50 To Life</td>
+      <td>+50 To Life</td>
+    </tr>
+    <tr>
+      <td>+1 To Light Radius</td>
+      <td>+1 To Light Radius</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{Repairs 1 Durability in ? Seconds}}$</td>
+    </tr>
+    <tr>
+      <td>Indestructible</td>
+      <td>Indestructible</td>
+    </tr>
+  </tbody>
+</table>
+
+#### Earth Shifter
+<table>
+  <thead>
+    <tr>
+      <th rowspan="5"><img src="/BTNeandertha1/BTDiablo/blob/main/images/GreatMaul.png" /></th>
+      <th>Two-Hand Damage: (115-132) To (630-720) (372.5-426 Avg)</th>
+    </tr>
+    <tr>
+      <th>Required Level: 69</th>
+    </tr>
+    <tr>
+      <th>Required Strength: 253</th>
+    </tr>
+    <tr>
+      <th>Durability: 60</th>
+    </tr>
+    <tr>
+      <th>Base Weapon Speed: [20]</th>
+    </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>+250-300% Enhanced Damage (varies)</td>
+      <td>+250-300% Enhanced Damage (varies)</td>
+    </tr>
+    <tr>
+      <td>+50% Damage To Undead</td>
+      <td>+50% Damage To Undead</td>
+    </tr>
+    <tr>
+      <td>+7 To Elemental Skills (Druid Only)</td>
+      <td>+7 To Elemental Skills (Druid Only)</td>
+    </tr>
+    <tr>
+      <td>25% Chance To Cast Level 14 Fissure On Striking</td>
+      <td>25% Chance To Cast Level $\textcolor{#9C87F7}{\text{28}}$ Fissure On Striking</td>
+    </tr>
+    <tr>
+      <td>10% Increased Attack Speed</td>
+      <td>$\textcolor{#9C87F7}{\text{60\%}}$ Increased Attack Speed</td>
+    </tr>
+    <tr>
+      <td>33% Chance of Crushing Blow</td>
+      <td>33% Chance of Crushing Blow</td>
+    </tr>
+    <tr>
+      <td>10% Faster Cast Rate</td>
+      <td>$\textcolor{#9C87F7}{\text{60\%}}$ Faster Cast Rate</td>
+    </tr>
+    <tr>
+      <td>Level 14 Volcano (30 charges)</td>
+      <td>Level 14 Volcano (30 charges)</td>
+    </tr>
+  </tbody>
+</table>
+
 #### The Cranium Basher
 <table>
   <thead>
     <tr>
-      <th rowspan="4"><img src="/BTNeandertha1/BTDiablo/blob/main/images/GreatMaul.png" /></th>
+      <th rowspan="4">Image</th>
       <th>Two-Hand Damage: (119-132) To (560-632) (339.5-382 Avg)</th>
     </tr>
     <tr>
@@ -368,7 +693,8 @@ Find all changes BTDiablo has made to Unique items here!
   </tbody>
 </table>
 
-### Staves
+## Staves
+### Elite
 #### Mang Song's Lesson
 <table>
   <thead>
