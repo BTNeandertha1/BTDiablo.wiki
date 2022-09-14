@@ -179,7 +179,8 @@ Find all changes BTDiablo has made to Unique items here!
   </tbody>
 </table>
 
-### Boots
+## Boots
+### Elite
 #### Shadow Dancer's
 <table>
   <thead>
@@ -240,9 +241,9 @@ Find all changes BTDiablo has made to Unique items here!
   </tbody>
 </table>
 
-## Weapons
-### Axes
-#### Executioner's Justice
+# Axes
+## Elite
+### Executioner's Justice
 <table>
   <thead>
     <tr>
