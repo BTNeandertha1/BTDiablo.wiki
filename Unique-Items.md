@@ -1,8 +1,8 @@
 Find all changes BTDiablo has made to Unique items here!
 
-## Axes
+### Axes
 
-### Executioner's Justice
+#### Executioner's Justice
 <table>
   <thead>
     <tr>
@@ -57,9 +57,9 @@ Find all changes BTDiablo has made to Unique items here!
   </tbody>
 </table>
 
-## Maces
+### Maces
 
-### The Cranium Basher
+#### The Cranium Basher
 <table>
   <thead>
     <tr>
@@ -128,9 +128,9 @@ Find all changes BTDiablo has made to Unique items here!
   </tbody>
 </table>
 
-## Staves
+### Staves
 
-### Mang Song's Lesson
+#### Mang Song's Lesson
 <table>
   <thead>
     <tr>
