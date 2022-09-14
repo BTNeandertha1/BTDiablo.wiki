@@ -2,7 +2,8 @@ Find all changes BTDiablo has made to Unique items here!
 
 ## Armor
 ### Body Armor
-### Steel Carapace
+#### Elite
+##### Steel Carapace
 <table>
   <thead>
     <tr>
