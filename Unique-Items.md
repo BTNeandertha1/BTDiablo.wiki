@@ -584,7 +584,7 @@ Find all changes BTDiablo has made to Unique items here!
     </tr>
     <tr>
       <td></td>
-      <td>$\textcolor{#9C87F7}{\text{-(20-25)% To Enemy Poison Resistances (varies)}}$</td>
+      <td>$\textcolor{#9C87F7}{\text{-(20-25)\% To Enemy Poison Resistances (varies)}}$</td>
     </tr>
     <tr>
       <td></td>
@@ -592,7 +592,7 @@ Find all changes BTDiablo has made to Unique items here!
     </tr>
     <tr>
       <td></td>
-      <td>$\textcolor{#9C87F7}{\text{+(3-4\) To Poison Javelin (Amazon Only) (varies)}}$</td>
+      <td>$\textcolor{#9C87F7}{\text{+(3-4) To Poison Javelin (Amazon Only) (varies)}}$</td>
     </tr>
     <tr>
       <td>Level 11 Plague Javelin (60 charges)</td>
