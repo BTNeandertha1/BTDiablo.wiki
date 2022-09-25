@@ -544,6 +544,71 @@ Find all changes BTDiablo has made to Unique items here!
   </tbody>
 </table>
 
+## Javelins
+### Elite
+#### Gargoyle's Bite
+<table>
+  <thead>
+    <tr>
+      <th rowspan="6">Image</th>
+      <th>Throw Damage: $\textcolor{#9C87F7}{\text{(30-47) To (215-331) (122.5-189 Avg)}}$<br\>(Previously (30-36) To (215-254) (122.5-145 Avg))</th>
+    </tr>
+    <tr>
+      <th>One-Hand Damage: $\textcolor{#9C87F7}{\text{(75-116) To (98-150) (86.5-133 Avg)}}$<br\>(Previously (75-89) To (98-115) (86.5-102 Avg))</th>
+    </tr>
+    <tr>
+      <th>Required Level: 70</th>
+    </tr>
+    <tr>
+      <th>Required Strength: 76</th>
+    </tr>
+    <tr>
+      <th>Required Dexterity: 145</th>
+    </tr>
+    <tr>
+      <th>Base Weapon Speed: [-10]</th>
+    </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>+180-230% Enhanced Damage (varies)</td>
+      <td>$\textcolor{#9C87F7}{\text{+180-330\%}}$ Enhanced Damage (varies)</td>
+    </tr>
+    <tr>
+      <td>+293 Poison Damage Over 10 Seconds</td>
+      <td>+293 Poison Damage Over 10 Seconds</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{-(20-25)% To Enemy Poison Resistances (varies)}}$</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{+(3-4) To Plague Javelin (Amazon Only) (varies)}}$</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{+(3-4) To Poison Javelin (Amazon Only) (varies)}}$</td>
+    </tr>
+    <tr>
+      <td>Level 11 Plague Javelin (60 charges)</td>
+      <td>Level 11 Plague Javelin (60 charges)</td>
+    </tr>
+    <tr>
+      <td>9-15% Life Stolen Per Hit (varies)</td>
+      <td>9-15% Life Stolen Per Hit (varies)</td>
+    </tr>
+    <tr>
+      <td>Replenishes Quantity [1 in 3 sec.]</td>
+      <td>Replenishes Quantity [1 in 3 sec.]</td>
+    </tr>
+  </tbody>
+</table>
+
 ## Maces
 ### Elite
 #### Stone Crusher
