@@ -1,7 +1,62 @@
 Find all changes BTDiablo has made to Unique items here!
 
 # Armor
-## Body Armor
+## Helms
+### Elite
+#### Steelshade
+<table>
+  <thead>
+    <tr>
+      <th rowspan="4">Image</th>
+      <th>Defense: 300-345 (varies)(Base Defense: 105-149)</th>
+    </tr>
+    <tr>
+      <th>Required Level: 62</th>
+    </tr>
+    <tr>
+      <th>Required Strength: 109</th>
+    </tr>
+    <tr>
+      <th>Durability: 24</th>
+    </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{+2 To All Skills}}$</td>
+    </tr>
+    <tr>
+      <td>+100-130% Enhanced Defense (varies)</td>
+      <td>+100-130% Enhanced Defense (varies)</td>
+    </tr>
+    <tr>
+      <td>Replenish Life +10-18 (varies)</td>
+      <td>Replenish Life $\textcolor{#9C87F7}{\text{+30-50}}$ (varies)</td>
+    </tr>
+    <tr>
+      <td>4-8% Mana Stolen Per Hit (varies)</td>
+      <td>4-8% Mana Stolen Per Hit (varies)</td>
+    </tr>
+    <tr>
+      <td>+5-11 Fire Absorb (varies)</td>
+      <td>+5-11 Fire Absorb (varies)</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{+20\% Increased Chance Of Blocking}}$</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{+20\% Faster Block Rate}}$</td>
+    </tr>
+  </tbody>
+</table>
+
+## Armor
 ### Elite
 #### Steel Carapace
 <table>
@@ -491,6 +546,66 @@ Find all changes BTDiablo has made to Unique items here!
 
 ## Maces
 ### Elite
+#### Stone Crusher
+<table>
+  <thead>
+    <tr>
+      <th rowspan="5">Image</th>
+      <th>One-Hand Damage: (190-210) To (231-256) (210.5-233 Avg)</th>
+    </tr>
+    <tr>
+      <th>Required Level: 68</th>
+    </tr>
+    <tr>
+      <th>Required Strength: 189</th>
+    </tr>
+    <tr>
+      <th>Durability: 65</th>
+    </tr>
+    <tr>
+      <th>Base Weapon Speed: [20]</th>
+    </tr>
+    <tr>
+      <th>Before</th>
+      <th>After</th>
+    </tr>
+  </thead>
+  <tbody>
+    <tr>
+      <td>+280-320% Enhanced Damage (varies)</td>
+      <td>+280-320% Enhanced Damage (varies)</td>
+    </tr>
+    <tr>
+      <td>Damage +10-30 (varies)</td>
+      <td>Damage +10-30 (varies)</td>
+    </tr>
+    <tr>
+      <td>+50% Damage To Undead</td>
+      <td>+50% Damage To Undead</td>
+    </tr>
+    <tr>
+      <td></td>
+      <td>$\textcolor{#9C87F7}{\text{20\% Increased Attack Speed}}$</td>
+    </tr>
+    <tr>
+      <td>-25% Target Defense</td>
+      <td>-25% Target Defense</td>
+    </tr>
+    <tr>
+      <td>40% Chance of Crushing Blow</td>
+      <td>40% Chance of Crushing Blow</td>
+    </tr>
+    <tr>
+      <td>-100 To Monster Defense Per Hit</td>
+      <td>-100 To Monster Defense Per Hit</td>
+    </tr>
+    <tr>
+      <td>+20-30 To Strength (varies)</td>
+      <td>+20-30 To Strength (varies)</td>
+    </tr>
+  </tbody>
+</table>
+
 #### Schaefer's Hammer
 <table>
   <thead>
