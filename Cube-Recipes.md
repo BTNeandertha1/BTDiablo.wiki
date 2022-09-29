@@ -47,7 +47,7 @@ Convert your junk jewels into a random rare Jewel.
 **99 Stacked Flawless Gems + Stamina Potion = 33 Perfect Gems of the same type**  
 **99 Stacked El-Lum Runes + Stamina Potion = 33 Higher Level Runes**  
 **100 Stacked Pul-Cham Runes + Stamina Potion = 50 Higher Level Runes**  
-**99 Stacked Essences + Stamina Potion = 33 of the next tier (see xxx)
+**99 Stacked Essences + Stamina Potion = 33 of the next tier (see [Essence Transmute](https://github.com/BTNeandertha1/BTDiablo/wiki/Cube-Recipes#essence-transmute))
 
 # Augment Recipes
 ** Zod Rune + Stone of Jordan + Sur Rune + Standard of Heroes + Charsi's Malus + ANY Body Armor = +1 to Teleport, 25% Better Chance of Getting Magic Items, 50% Extra Gold From Monsters, +1 to Light Radius**  
