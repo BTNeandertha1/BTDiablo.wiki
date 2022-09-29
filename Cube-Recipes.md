@@ -50,7 +50,7 @@ Convert your junk jewels into a random rare Jewel.
 **99 Stacked Essences + Stamina Potion = 33 of the next tier (see [Essence Transmute](https://github.com/BTNeandertha1/BTDiablo/wiki/Cube-Recipes#essence-transmute))**
 
 # Augment Recipes
-** Zod Rune + Stone of Jordan + Sur Rune + Standard of Heroes + Charsi's Malus + ANY Body Armor = +1 to Teleport, 25% Better Chance of Getting Magic Items, 50% Extra Gold From Monsters, +1 to Light Radius**  
+**Zod Rune + Stone of Jordan + Sur Rune + Standard of Heroes + Charsi's Malus + ANY Body Armor = +1 to Teleport, 25% Better Chance of Getting Magic Items, 50% Extra Gold From Monsters, +1 to Light Radius**  
 **Cham Rune + Standard of Heroes + Ist Rune + Lem Rune + Charsi's Malus + ANY gear piece = 25% Better Chance of Getting Magic Items, 50% Extra Gold From Monsters, +1 to Light Radius**
 
 # Corruptions
