@@ -26,7 +26,7 @@ Use a Scroll of Town Portal or Scroll of Identify to exchange your Uber Keys to 
 
 # Standard of Heroes
 **4 Unique Jewelry (Rings, Amulets, & Jewels) = Standard of Heroes**  
-**Hratli's Spiritual Herb + Standard of Heroes = Repair Durability / Replenish Quantity**  
+**Hratli's Spiritual Herb + Standard of Heroes = Add Repair Durability or Replenish Quantity**  
 Standard of Heroes has a use now!
 
 # Rare Reroll
@@ -38,7 +38,7 @@ This formula has the possibility of creating a higher quality Rare Item than the
 
 # Charsi's Malus
 **Charsi's Malus + Quiver = Replenish Quantity**  
-Use this recipe to replenish your quiver to full.
+Use this recipe to add Replenishes Quantity to your quiver.
 
 **Charsi's Malus + 9 Jewels = 1 Rare Jewel**  
 Convert your junk jewels into a random rare Jewel.
