@@ -1,4 +1,5 @@
 # Rune Downgrading
+
 **Rune + Flawed Gem = 1 Lower Level Rune**  
 You can cube a rune with a Flawed gem to downgrade it one tier lower.
 
