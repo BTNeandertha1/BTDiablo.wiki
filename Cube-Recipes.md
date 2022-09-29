@@ -1,5 +1,4 @@
 # Rune Downgrading
-
 **Rune + Flawed Gem = 1 Lower Level Rune**  
 You can cube a rune with a Flawed gem to downgrade it one tier lower.
 
@@ -83,7 +82,7 @@ The chance to get sockets is listed below:
   * 6 sockets = 8%
 
 ## Unique Charm Corruption
-###Annihilus Small Charm
+### Annihilus Small Charm
 Corruptions have a 100% chance to add a corruption.  
 **Hellfire Ashes + Annihilus = random corruption**  
 
@@ -97,7 +96,7 @@ Here are the possible Annihilus corruptions:
 * +5% to Experience Gained
 * 20 Life + 17 Mana
 
-###Hellfire Torch Large Charm
+### Hellfire Torch Large Charm
 Corruptions have a 100% chance to add a corruption.  
 **2 Hellfire Ashes + Hellfire Torch = Stage 1 | then repeat = random corruption**  
 
@@ -115,7 +114,7 @@ Here are the possible Hellfire Torch corruptions:
 * Level 10 Vigor Aura When Equipped
 * Level 10 Blessed Aim Aura When Equipped
 
-###Gheed's Fortune Grand Charm
+### Gheed's Fortune Grand Charm
 Corruptions have a 32.5% chance to reroll as a random magic and 67.5% chance to add a corruption.  
 **Hellfire Ashes + Gheed's Fortune = random corruption**  
 
