@@ -1,1 +1,1 @@
-Welcome to the BTDiablo wiki!
+The wiki for BTDiablo can be found at [https://btd.miraheze.org/](https://btd.miraheze.org/)!
